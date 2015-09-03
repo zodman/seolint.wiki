@@ -7,13 +7,13 @@ La aplicación consiste en hace un análisis del seo de una página revisando lo
 
 1.- html tags:
 
-title
-h1, h2, .. h6
-strong
-em
-p
-li
-img:alt, img:title, img:src
+* title  
+* h1, h2, .. h6  
+* strong  
+* em  
+* p  
+* li  
+* img:alt, img:title, img:src  
 
 Obtiene las ligas rotas del sitio y las frecuencias de palabras.
 
